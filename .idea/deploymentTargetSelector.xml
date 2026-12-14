@@ -4,9 +4,11 @@
     <selectionStates>
       <SelectionState runConfigName="LocationUpdates">
         <option name="selectionMode" value="DROPDOWN" />
+        <DialogSelection />
       </SelectionState>
       <SelectionState runConfigName="BasicLocationSample">
         <option name="selectionMode" value="DROPDOWN" />
+        <DialogSelection />
       </SelectionState>
     </selectionStates>
   </component>
